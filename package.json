@@ -1,0 +1,16 @@
+{
+  "name": "location-context-tool",
+  "version": "1.0.0",
+  "description": "Enriched location context tool for AI agents — resolves US ZIP codes into structured weather, air quality, and outdoor conditions.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "server": "node index.js --server"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["location", "weather", "air-quality", "ai-agent", "context-tool"],
+  "license": "MIT"
+}
